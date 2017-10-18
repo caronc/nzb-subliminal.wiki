@@ -41,7 +41,6 @@ UpdateTimestamp: Yes
 # codes with commas. Example: en, fr
 Languages: en
 
-
 # Subliminal Single Mode Setting (yes, no).
 #
 # Download content without the language code in the subtitles filename.
@@ -205,8 +204,8 @@ MaxAge: 24
 # NOTE: This option is only applied to Post Processing.
 Overwrite: no
 
-
 # Setting this to yes before creating a ticket would 'really' help me debug
 # any strange issues you have.
 Debug: no
 ```
+**Note:** If you provide a configuration file with an directive missing, then it's default value (defined above) is used. This is useful to know because it means you don't have to have a complicated configuration file if the default entries are already adequate enough.
