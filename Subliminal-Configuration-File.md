@@ -75,7 +75,10 @@ FetchMode: BestScore
 # Search Mode (basic, advanced).
 #
 #  basic    - presumed subtitles are guessed based on the (deobsfucated)
-#             filename alone.
+#             filename alone. If you're using SABnzbd and are using it's
+#             'sorting' feature (where it handles the deobsfucation for you),
+#             then you don't need to used the advance mode; basic will
+#             work fine.
 #  advanced - presumed subtiltes are guessed based on the (deobsfucated)
 #             filename (same as basic).  But further processing occurs to
 #             help obtain more accurate results. Meta data extracted from
